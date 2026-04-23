@@ -1,0 +1,35 @@
+É um pagamento único que lhe dá a chave para entrar em milhões de telemóveis com a credibilidade da Google. Um técnico prefere pagar 3€ numa loja oficial do que descarregar um ficheiro desconhecido.
+Já que vai avançar, aqui fica um "Kit de Preparação" para que, assim que a sua conta for aprovada, possa publicar a app imediatamente e começar a vender:
+1. Preparar a Parte Burocrática (Faça isto já)
+A Google agora é rigorosa com a verificação de identidade. Tenha à mão:
+Foto do Cartão de Cidadão (Frente e Verso): Bem nítida.
+Comprovativo de Morada: Uma conta da luz ou extrato bancário recente em seu nome.
+Conta Bancária: Terá de configurar o "Perfil de Pagamentos" na consola para receber o dinheiro das vendas (o Google paga-lhe mensalmente direto na conta).
+2. Converter o Código (O Passo Técnico)
+Enquanto a Google verifica os seus documentos (pode demorar uns dias), transforme o seu código num ficheiro .AAB (Android App Bundle).
+Se não quer programar, recomendo usar o site WebIntoApp (versão gratuita ou paga barata) ou o AppsGeyser.
+Certifique-se de que o ID do pacote (ex: com.seunome.bastidoresutp) é único.
+Importante: Na configuração, defina a orientação do ecrã para "Portrait" (Vertical) para não desformatar o layout.
+3. A "Montra" da Loja (O que vende a App)
+É aqui que o cliente decide se compra ou não.
+Nome da App: Use palavras-chave.
+Sugestão: "Bastidores UTP - Relatórios Técnicos" ou "Certificação de Rede UTP".
+O Ícone: Não use apenas uma letra. Vá ao Canva (é grátis) e crie um ícone 512x512px.
+Ideia: Um cabo de rede azul a formar um "visto" (check) ou a frente de um bastidor estilizada.
+Capturas de Ecrã (Screenshots): Tire prints do seu telemóvel com a app aberta.
+Mostre a lista preenchida (com verdes e vermelhos).
+Mostre o ecrã de configurações.
+Truque: Use uma ferramenta online como o "App Mockup" para colocar os prints dentro de uma moldura de telemóvel, fica muito mais profissional.
+4. Descrição Vendedora
+Na descrição da loja, destaque os problemas que a sua app resolve. Exemplo de texto para usar:
+"Cansado de anotar a certificação de pontos de rede em papel?
+O Bastidores UTP é a ferramenta essencial para técnicos de telecomunicações e informática. Organize, teste e gere relatórios dos seus bastidores diretamente no telemóvel.
+✅ 100% Offline: Funciona em caves e obras sem internet.
+✅ Relatórios Instantâneos: Exporte em texto (.txt) pronto para enviar ao cliente ou copiar para o WhatsApp.
+✅ Visual Intuitivo: Identifique falhas e sucessos com um toque.
+✅ Personalizável: Adicione o nome da sua empresa, do técnico e do cliente.
+Poupe tempo e mostre profissionalismo. Baixe agora e digitalize o seu trabalho."
+5. Preço Sugerido
+Para este tipo de ferramenta de nicho (utilitário profissional), não tenha medo de cobrar.
+Recomendação: Entre 2,99€ e 4,99€.
+É o preço de um café e um pastel. Um técnico recupera esse investimento no primeiro bastidor que organizar mais rápido.
